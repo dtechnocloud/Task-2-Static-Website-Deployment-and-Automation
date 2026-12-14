@@ -78,6 +78,48 @@ Task-2/
 │
 └── README.md
 ```
+## Prerequisites
+
+Before running the automation script, ensure the following tools are installed:
+
+- Python 3.x
+- AWS CLI
+- Boto3 Python Library
+- AWS IAM User with Programmatic Access
+
+## Installation
+
+Install the required dependency:
+
+```bash
+pip install boto3
+```
+
+## AWS CLI Configuration
+
+Configure AWS CLI using IAM credentials:
+
+```bash
+aws configure
+```
+
+Provide:
+- AWS Access Key ID
+- AWS Secret Access Key
+- Default Region
+- Output Format
+
+## Verify Configuration
+
+```bash
+aws sts get-caller-identity
+```
+
+## Run the Script
+
+```bash
+python ec2_cost_report.py
+```
 
 ## Learning Outcomes
 
